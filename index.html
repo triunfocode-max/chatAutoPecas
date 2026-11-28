@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="Atendimento inteligente e orçamento de autopeças.">
+  <title>PeçaCerta — Autopeças sem complicação</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="PeçaCerta início">
+      <span class="brand-mark">P<span>+</span></span>
+      <span>peça<span class="brand-light">certa</span></span>
+    </a>
+    <div class="topbar-right">
+      <span class="store-status"><i></i> Atendimento online</span>
+      <a class="help-link" href="tel:+551130001234">☎ <span>(11) 3000-1234</span></a>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="intro">
+      <div class="eyebrow"><span class="spark">✳</span> SEU ESPECIALISTA EM AUTOPEÇAS</div>
+      <h1>A peça certa.<br><span>Sem adivinhação.</span></h1>
+      <p>Conte o que seu carro precisa. A gente encontra a peça compatível, monta seu orçamento e prepara o pedido.</p>
+      <div class="trust-row">
+        <div class="trust-icon">✓</div><span>Compatibilidade verificada</span>
+        <div class="trust-icon trust-icon-box">▣</div><span>Busca no catálogo</span>
+      </div>
+      <div class="vehicle-card">
+        <div class="vehicle-heading"><div class="vehicle-icon">🚘</div><div><strong>Qual é o seu carro?</strong><small>Ajuda a encontrar a peça exata</small></div></div>
+        <div class="vehicle-fields">
+          <label>Marca<input id="vehicle-make" placeholder="Ex.: Toyota"></label>
+          <label>Modelo<input id="vehicle-model" placeholder="Ex.: Corolla"></label>
+          <div class="vehicle-bottom">
+            <label>Ano<input id="vehicle-year" inputmode="numeric" placeholder="2020"></label>
+            <label>Motor<input id="vehicle-engine" placeholder="2.0"></label>
+          </div>
+        </div>
+        <div class="vehicle-foot"><span>ⓘ</span> Não sabe algum dado? Pode deixar em branco.</div>
+      </div>
+      <div class="catalog-note"><span class="catalog-icon">▤</span><span><strong>Preparado para 20 mil+ itens</strong><small>Suspensão, freios, motor e muito mais</small></span><span class="note-arrow">↗</span></div>
+    </section>
+
+    <section class="chat-panel" aria-label="Conversa com especialista">
+      <div class="chat-header">
+        <div class="assistant-avatar">P<span>+</span><i></i></div>
+        <div class="assistant-info"><strong>Especialista PeçaCerta</strong><span><i></i> Assistente virtual • responde na hora</span></div>
+        <button class="more-button" aria-label="Mais opções">···</button>
+      </div>
+      <div class="chat-content" id="chat-content" aria-live="polite">
+        <div class="day-divider"><span>HOJE</span></div>
+        <div class="message-row">
+          <div class="message-avatar">P<span>+</span></div>
+          <div class="message-stack">
+            <div class="bubble assistant-bubble">Oi! 👋 Sou seu especialista em autopeças. Me conta o que você está procurando ou descreva o problema do carro. Vou ajudar a encontrar a peça certa.</div>
+            <time>Agora</time>
+          </div>
+        </div>
+        <div class="suggestions" id="suggestions">
+          <span class="suggestion-label">EXPERIMENTE PERGUNTAR</span>
+          <button class="suggestion" data-prompt="Preciso de pastilhas de freio">🛑 <span>Pastilhas de freio</span></button>
+          <button class="suggestion" data-prompt="Quero amortecedores dianteiros">🔧 <span>Amortecedores</span></button>
+          <button class="suggestion" data-prompt="Estou procurando peças para o motor">⚙️ <span>Peças para motor</span></button>
+        </div>
+      </div>
+      <div class="chat-footer">
+        <form id="chat-form" class="composer">
+          <button type="button" class="attach-button" aria-label="Anexar foto" title="Em breve">＋</button>
+          <input id="chat-input" autocomplete="off" placeholder="Escreva sua mensagem..." aria-label="Sua mensagem">
+          <button type="submit" class="send-button" aria-label="Enviar mensagem">↑</button>
+        </form>
+        <div class="composer-hint"><span>✦</span> Dica: informe modelo, ano e motor para uma busca mais precisa.</div>
+      </div>
+    </section>
+  </main>
+  <footer class="page-footer"><span>© 2025 PeçaCerta Autopeças</span><span>Atendimento inteligente, com cuidado de especialista.</span></footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
